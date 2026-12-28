@@ -11,8 +11,13 @@
 <link href="brand/favicons/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="brand/favicons/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="brand/site.webmanifest" rel="manifest"/>
-<meta content="#0F2C59" name="theme-color"/>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Playfair+Display:wght@600;700;800;900&amp;family=Inter:wght@300;400;500;600;700;800&amp;family=Noto+Sans+KR:wght@300;400;500;700&amp;family=Noto+Serif+KR:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<meta content="#1B3A94" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="https://pnpp.kr/" property="og:url"/>
+<meta content="PNP Partners | HR Consulting" property="og:title"/>
+<meta content="조직이 성장하면 CEO의 개인기가 아닌 제도를 통한 관리가 필요합니다. PNP Partners는 맞춤형 HR 시스템을 구축합니다." property="og:description"/>
+<meta content="https://pnpp.kr/brand/link-preview.png" property="og:image"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 
 <!-- Netlify Identity widget — catches invite tokens and routes new users to /admin/ -->
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
@@ -26,79 +31,49 @@
   }
 </script>
 <style>
-        /* === CSS VARIABLES — Brand v1.0 === */
+        /* === CSS VARIABLES — Brand v2.0 === */
         :root {
-            --primary-navy: #0F2C59;
-            --secondary-blue: #1A4D8F;
-            --accent-color: #B8893D;      /* brass — the dot */
-            --accent-deep: #9A7232;
-            --champagne: #E8D9B5;
-            --text-dark: #1A1A1A;          /* ink */
-            --text-light: #6B7280;         /* slate */
-            --bg-light: #FAF8F4;           /* bone */
+            --primary-blue: #1B3A94;
+            --deep-blue: #142C72;
+            --light-blue: #5B82D6;
+            --on-blue: #D9E2F7;
+            --ink: #000000;
+            --text-light: #4A5160;
+            --bg-light: #EEF1F6;
             --white: #FFFFFF;
-            --border-color: #E5E7EB;
-            --transition: all 0.3s ease;
+            --border-color: #D8DEE9;
+            --transition: all 0.2s ease;
 
-            --font-display: 'Playfair Display', 'Noto Serif KR', 'Georgia', serif;
-            --font-body: 'Inter', 'Noto Sans KR', -apple-system, sans-serif;
+            --font-body: 'Noto Sans', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
         }
 
         /* === GLOBAL STYLES === */
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: var(--font-body);
-            color: var(--text-dark);
-            line-height: 1.65;
-            background-color: var(--white);
-            scroll-behavior: smooth;
-        }
-        h1, h2, h3, h4 {
-            font-family: var(--font-display);
-            color: var(--primary-navy);
-            font-weight: 600;
-            line-height: 1.1;
-            letter-spacing: -0.02em;
-        }
+        body { font-family: var(--font-body); color: var(--ink); line-height: 1.65; background-color: var(--white); word-break: keep-all; overflow-wrap: break-word; }
+        h1, h2, h3, h4 { color: var(--ink); font-weight: 700; line-height: 1.25; letter-spacing: -0.015em; }
         p { margin-bottom: 1rem; color: var(--text-light); }
         .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
 
-        .section-title {
-            text-align: center; font-size: 2.6rem; margin-bottom: 3.5rem;
-            position: relative; padding-bottom: 1.2rem;
-            letter-spacing: -0.03em;
-        }
-        .section-title::after {
-            content: ''; position: absolute; bottom: 0; left: 50%;
-            transform: translateX(-50%); width: 40px; height: 2px;
-            background-color: var(--accent-color); border-radius: 2px;
-        }
+        .section-title { font-size: 2.4rem; margin-bottom: 3rem; }
+
         section { padding: 6rem 0; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+        :focus-visible { outline: 3px solid var(--light-blue); outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 
         /* === NAVIGATION === */
         header {
-            background-color: rgba(255, 255, 255, 0.98);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            background-color: var(--white);
+            border-bottom: 1px solid var(--border-color);
             position: fixed; width: 100%; top: 0; z-index: 1000;
         }
         nav { display: flex; justify-content: space-between; align-items: center; height: 80px; }
-        .logo {
-            display: inline-flex; align-items: center; gap: 12px;
-            font-family: 'Fraunces', 'Noto Serif KR', 'Georgia', serif;
-            font-size: 1.5rem; font-weight: 600;
-            color: var(--primary-navy); text-decoration: none;
-            z-index: 1001; letter-spacing: -0.02em;
-        }
-        .logo::before {
-            content: ''; width: 14px; height: 14px;
-            background: var(--accent-color); border-radius: 50%;
-            flex-shrink: 0;
-        }
+        .logo { display: block; line-height: 0; z-index: 1001; }
 
+        .logo img { height: 46px; width: auto; }
         .nav-links { display: flex; gap: 2.5rem; align-items: center; margin-right: auto; margin-left: 3rem; }
-        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 600; font-size: 0.95rem; transition: var(--transition); }
-        .nav-links a:hover { color: var(--accent-color); }
+        .nav-links a { text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.95rem; transition: var(--transition); }
+        .nav-links a:hover { color: var(--primary-blue); }
 
         .nav-controls { display: flex; align-items: center; gap: 1.5rem; z-index: 1001; }
         .lang-toggle {
@@ -112,33 +87,22 @@
             transition: var(--transition);
         }
         .lang-btn.active {
-            color: var(--accent-color);
+            color: var(--primary-blue);
         }
-        .lang-btn:hover:not(.active) { color: var(--primary-navy); }
+        .lang-btn:hover:not(.active) { color: var(--primary-blue); }
         .lang-divider {
             color: var(--border-color); font-size: 0.85rem;
             user-select: none;
         }
 
         .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
-        .hamburger span { width: 25px; height: 3px; background-color: var(--primary-navy); border-radius: 3px; transition: var(--transition); }
+        .hamburger span { width: 25px; height: 3px; background-color: var(--primary-blue); border-radius: 3px; transition: var(--transition); }
 
         /* === HERO SECTION === */
-        .hero {
-            margin-top: 80px; height: 80vh;
-            background: linear-gradient(rgba(15, 44, 89, 0.85), rgba(15, 44, 89, 0.85)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat fixed;
-            display: flex; align-items: center; text-align: center; color: var(--white);
-        }
-        .hero-eyebrow {
-            font-size: 0.78rem;
-            letter-spacing: 0.28em;
-            text-transform: uppercase;
-            color: var(--champagne);
-            font-weight: 600;
-            margin-bottom: 1.8rem;
-        }
-        .hero h1 { color: var(--white); font-size: 3.8rem; margin-bottom: 1.5rem; letter-spacing: -0.03em; }
-        .hero p { color: #E2E8F0; font-size: 1.25rem; max-width: 800px; margin: 0 auto 2.5rem; font-weight: 300; }
+        .hero { margin-top: 80px; min-height: 80vh; background: linear-gradient(rgba(27, 58, 148, 0.9), rgba(27, 58, 148, 0.9)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; display: flex; align-items: center; color: var(--white); }
+        .hero-eyebrow { font-size: 1.1rem; color: var(--on-blue); font-weight: 600; margin-bottom: 1.2rem; }
+        .hero h1 { color: var(--white); font-size: 3.8rem; max-width: 900px; margin-bottom: 1.5rem; line-height: 1.2; letter-spacing: -0.025em; }
+        .hero p { color: var(--white); font-size: 1.25rem; max-width: 680px; margin: 0; }
 
         /* === TRUST STRIP === */
         .trust-strip {
@@ -147,44 +111,22 @@
             border-bottom: 1px solid var(--border-color);
             padding: 3rem 0;
         }
-        .trust-label {
-            text-align: center;
-            font-size: 0.72rem;
-            letter-spacing: 0.28em;
-            text-transform: uppercase;
-            color: var(--accent-color);
-            font-weight: 600;
-            margin-bottom: 1.8rem;
-        }
-        .trust-logos {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 1.5rem 3.5rem;
-        }
-        .trust-logo {
-            font-family: var(--font-display);
-            font-weight: 600;
-            font-size: 1.1rem;
-            color: var(--text-light);
-            letter-spacing: -0.01em;
-            opacity: 0.75;
-            white-space: nowrap;
-        }
+        .trust-label { font-size: 1rem; color: var(--primary-blue); font-weight: 700; margin-bottom: 1rem; }
+        .trust-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 3rem; }
+        .trust-logo { font-weight: 600; font-size: 1.15rem; color: var(--text-light); white-space: nowrap; }
 
         /* === ABOUT CEO SECTION === */
         .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: center; }
-        .about-img img { width: 100%; max-width: 450px; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); display: block; margin: 0 auto; }
+        .about-img img { width: 100%; max-width: 450px; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); display: block; }
         .about-text h3 { font-size: 2.2rem; margin-bottom: 0.5rem; }
-        .about-text .title { color: var(--accent-color); font-weight: 600; font-size: 1.1rem; margin-bottom: 1.5rem; display: block; text-transform: uppercase; letter-spacing: 1px; }
+        .about-text .title { color: var(--primary-blue); font-weight: 600; font-size: 1.1rem; margin-bottom: 1.5rem; display: block; }
         .about-text ul { list-style: none; margin-top: 2rem; }
         .about-text ul li { position: relative; padding-left: 30px; margin-bottom: 15px; color: var(--text-light); font-size: 1.05rem; }
-        .about-text ul li::before { content: '✓'; color: var(--accent-color); position: absolute; left: 0; font-weight: bold; font-size: 1.2rem; }
+        .about-text ul li::before { content: '✓'; color: var(--primary-blue); position: absolute; left: 0; font-weight: bold; font-size: 1.2rem; }
 
         /* === SERVICES SECTION === */
         .bg-light-sec { background-color: var(--bg-light); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 2.5rem; }
 
         .service-card {
             background: var(--white); padding: 3rem 2.5rem; border-radius: 12px;
@@ -197,22 +139,22 @@
             background-color: transparent; transition: var(--transition);
         }
         .service-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
-        .service-card:hover::before { background-color: var(--accent-color); }
+        .service-card:hover::before { background-color: var(--primary-blue); }
         .service-card * { pointer-events: none; }
-        .service-icon { font-size: 2.5rem; margin-bottom: 1.5rem; }
+        .service-icon { width: 44px; height: 44px; margin-bottom: 1.5rem; color: var(--primary-blue); }
         .service-card h3 { font-size: 1.4rem; margin-bottom: 1rem; }
         .service-card p { flex-grow: 1; }
 
         .learn-more-btn {
-            margin-top: 1.5rem; color: var(--secondary-blue); font-weight: 600;
+            margin-top: 1.5rem; color: var(--primary-blue); font-weight: 600;
             font-size: 0.95rem; display: flex; align-items: center; gap: 5px; transition: var(--transition);
         }
-        .service-card:hover .learn-more-btn { color: var(--accent-color); gap: 10px; }
+        .service-card:hover .learn-more-btn { color: var(--primary-blue); gap: 10px; }
 
         /* === MODALS === */
         .custom-modal {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background-color: rgba(15, 44, 89, 0.85); backdrop-filter: blur(8px);
+            background-color: rgba(20, 44, 114, 0.85); backdrop-filter: blur(8px);
             z-index: 9999; display: flex; justify-content: center; align-items: center;
             opacity: 0; visibility: hidden;
             transition: opacity 0.3s ease, visibility 0.3s ease;
@@ -233,52 +175,44 @@
             background: var(--bg-light); width: 40px; height: 40px;
             display: flex; justify-content: center; align-items: center; border-radius: 50%;
         }
-        .close-btn:hover { background-color: #E2E8F0; color: var(--text-dark); }
+        .close-btn:hover { background-color: var(--border-color); color: var(--ink); }
 
-        .custom-modal-content h2 { font-size: 2rem; margin-bottom: 1rem; color: var(--primary-navy); }
-        .custom-modal-content h4 { color: var(--accent-color); margin: 1.5rem 0 0.8rem; font-size: 1.2rem; letter-spacing: 0.5px; }
+        .custom-modal-content h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .custom-modal-content h4 { color: var(--primary-blue); margin: 1.5rem 0 0.8rem; font-size: 1.2rem; letter-spacing: 0.5px; }
         .custom-modal-content ul { list-style: none; margin-bottom: 1.5rem; }
         .custom-modal-content ul li { position: relative; padding-left: 20px; margin-bottom: 8px; color: var(--text-light); }
-        .custom-modal-content ul li::before { content: '•'; color: var(--secondary-blue); position: absolute; left: 0; font-weight: bold; font-size: 1.2rem; }
+        .custom-modal-content ul li::before { content: '•'; color: var(--primary-blue); position: absolute; left: 0; font-weight: bold; font-size: 1.2rem; }
 
         .modal-cta { margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--border-color); text-align: right; }
         .btn-primary {
-            background-color: var(--accent-color); color: var(--white); border: none; padding: 1rem 2rem;
+            background-color: var(--primary-blue); color: var(--white); border: none; padding: 1rem 2rem;
             border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 1.05rem;
-            text-decoration: none; display: inline-block; transition: var(--transition);
+            text-decoration: none; display: inline-block; transition: background-color 0.2s ease, transform 0.2s ease;
         }
-        .btn-primary:hover { background-color: var(--accent-deep); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(184, 137, 61, 0.3); }
+        .btn-primary:hover { background-color: var(--deep-blue); transform: translateY(-2px); }
 
         /* === CONTACT SECTION === */
-        .contact-intro { text-align: center; max-width: 600px; margin: 0 auto 3rem auto; font-size: 1.1rem; }
-        .contact-wrapper { display: grid; grid-template-columns: 1fr 1.5fr; gap: 3rem; max-width: 1000px; margin: 0 auto; }
-        .contact-info-box { background: var(--primary-navy); color: var(--white); padding: 3rem 2.5rem; border-radius: 12px; }
-        .contact-info-box h3 { color: var(--accent-color); margin-bottom: 0.3rem; font-size: 1.9rem; line-height: 1; font-family: 'Fraunces', 'Noto Serif KR', 'Georgia', serif; letter-spacing: -0.02em; }
-        .contact-info-box .tagline {
-            color: var(--champagne);
-            font-family: 'Inter', sans-serif;
-            font-weight: 500;
-            font-size: 0.72rem;
-            letter-spacing: 0.28em;
-            text-transform: uppercase;
-            margin-bottom: 2.5rem;
-        }
+        .contact-intro { max-width: 680px; margin: -1.8rem 0 3rem; font-size: 1.1rem; }
+        .contact-wrapper { display: grid; grid-template-columns: 1fr 1.5fr; gap: 3rem; }
+        .contact-info-box { background: var(--primary-blue); color: var(--white); padding: 3rem 2.5rem; border-radius: 12px; }
+
+        .contact-logo { display: block; width: 220px; max-width: 100%; height: auto; margin-bottom: 2.5rem; }
         .contact-info-item { margin-bottom: 1.5rem; }
-        .contact-info-item span { display: block; font-size: 0.9rem; color: #A0AEC0; text-transform: uppercase; margin-bottom: 0.3rem; }
+        .contact-info-item span { display: block; font-size: 0.9rem; color: var(--on-blue); margin-bottom: 0.3rem; }
         .contact-info-item p { color: var(--white); font-size: 1.1rem; margin: 0; }
 
         .contact-form-box { background: var(--white); padding: 3rem; border-radius: 12px; border: 1px solid var(--border-color); }
         .form-group { margin-bottom: 1.5rem; }
-        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--primary-navy); font-size: 0.95rem; }
-        .form-control { width: 100%; padding: 0.8rem 1rem; border: 1px solid #CBD5E0; border-radius: 6px; font-family: inherit; font-size: 1rem; background-color: #F8FAFC; }
-        .form-control:focus { outline: none; border-color: var(--primary-navy); background-color: var(--white); box-shadow: 0 0 0 3px rgba(15, 44, 89, 0.1); }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--primary-blue); font-size: 0.95rem; }
+        .form-control { width: 100%; padding: 0.8rem 1rem; border: 1px solid #8A94A6; border-radius: 6px; font-family: inherit; font-size: 1rem; background-color: var(--white); }
+        .form-control:focus { outline: none; border-color: var(--primary-blue); background-color: var(--white); box-shadow: 0 0 0 3px rgba(27, 58, 148, 0.15); }
         textarea.form-control { resize: vertical; min-height: 120px; }
         .submit-btn {
-            background-color: var(--primary-navy); color: var(--white); border: none;
-            padding: 0.9rem 2rem; border-radius: 6px; cursor: pointer; font-weight: 600;
+            background-color: var(--primary-blue); color: var(--white); border: none;
+            padding: 0.9rem 2rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-weight: 600;
             font-size: 1rem; transition: var(--transition);
         }
-        .submit-btn:hover { background-color: var(--secondary-blue); transform: translateY(-2px); }
+        .submit-btn:hover { background-color: var(--deep-blue); transform: translateY(-2px); }
         .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
         .form-status {
             margin-top: 1.2rem;
@@ -291,21 +225,29 @@
         .form-status.error { display: block; background: #FDF2F2; color: #8B2D2D; border: 1px solid #F4C7C3; }
 
         /* === FOOTER === */
-        footer { background-color: #0A1D3D; color: #A0AEC0; text-align: center; padding: 2.5rem 0; font-size: 0.9rem; }
+        footer { background-color: var(--deep-blue); text-align: center; padding: 2.5rem 0; font-size: 0.9rem; }
+
+        footer p { color: var(--on-blue); margin: 0; }
 
         /* === RESPONSIVE === */
         @media (max-width: 900px) { .contact-wrapper { grid-template-columns: 1fr; } }
         @media (max-width: 768px) {
             .nav-links {
-                position: absolute; top: 80px; left: 0; width: 100%; background-color: rgba(255, 255, 255, 0.98);
+                position: absolute; top: 80px; left: 0; width: 100%; background-color: var(--white);
                 backdrop-filter: blur(10px); flex-direction: column; align-items: center; padding: 2rem 0; margin: 0;
                 gap: 2rem; box-shadow: 0 10px 15px rgba(0,0,0,0.05); transform: translateY(-150%); opacity: 0;
                 transition: var(--transition); z-index: 999;
             }
             .nav-links.active { transform: translateY(0); opacity: 1; }
             .hamburger { display: flex; }
-            .hero h1 { font-size: 2.5rem; }
-            .about-grid { grid-template-columns: 1fr; }
+            .logo img { height: 40px; }
+            .nav-controls { gap: 0.75rem; }
+            .hero h1 { font-size: 2.3rem; }
+            .hero p { font-size: 1.1rem; }
+            .section-title { font-size: 1.9rem; margin-bottom: 2.2rem; }
+            .contact-info-box, .contact-form-box { padding: 2rem 1.5rem; }
+            .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+            .contact-intro { margin-top: -1.2rem; }
             section { padding: 4rem 0; }
             .custom-modal-content { padding: 2.5rem 1.5rem; }
         }
@@ -316,7 +258,7 @@
 <header>
 <div class="container">
 <nav>
-<a class="logo" data-cms="site.logo" href="#">PNP Partners</a>
+<a class="logo" href="#"><img alt="PNP Partners, People &amp; Performance" height="46" src="brand/logos/pnp-logo-blue.svg" width="192"/></a>
 <div class="nav-links" id="navLinks">
 <a data-en="About CEO" data-ko="대표 소개" href="#about">About CEO</a>
 <a data-en="Services" data-ko="제공 서비스" href="#services">Services</a>
@@ -375,7 +317,7 @@
 <h2 class="section-title translatable" data-cms="services.t0" data-en="Core Services and Packages" data-ko="핵심 역량 및 제공 서비스">Core Services and Packages</h2>
 <div class="services-grid">
 <div class="service-card" data-modal="modal-sme" role="button" tabindex="0">
-<div class="service-icon">📊</div>
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 44 44"><path d="M5 39h34M10 32v-8M22 32V16M34 32V6"/></svg></div>
 <h3 class="translatable" data-cms="services.t1" data-en="SME HR Coaching" data-ko="중소기업 인사 코칭">SME HR Coaching</h3>
 <p class="translatable" data-cms="services.t2" data-en="Coaching-style consulting tailored for SMEs. Transition from relying on the CEO's intuition to building a systematized HR management structure." data-ko="중소기업의 현실을 반영한 코칭 방식의 컨설팅. 사장의 직관에 의존하던 인사 관리에서 벗어나 제도화된 인사관리를 구축합니다.">
                        Coaching-style consulting tailored for SMEs. Transition from relying on the CEO's intuition to building a systematized HR management structure.
@@ -383,7 +325,7 @@
 <div class="learn-more-btn translatable" data-cms="services.t3" data-en="Learn more →" data-ko="자세히 보기 →">Learn more →</div>
 </div>
 <div class="service-card" data-modal="modal-exec" role="button" tabindex="0">
-<div class="service-icon">🤝</div>
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 44 44"><circle cx="16" cy="14" r="7"/><path d="M4 38c0-8 5-12 12-12s12 4 12 12M29 7.500a7 7 0 0 1 0 13M33 27c4.500 1.500 7 5.500 7 11"/></svg></div>
 <h3 class="translatable" data-cms="services.t4" data-en="Manager and Exec Coaching" data-ko="관리자 및 임원 코칭">Manager and Exec Coaching</h3>
 <p class="translatable" data-cms="services.t5" data-en="An intensive 3-6 week program to strengthen your organization's core. We improve practical leadership and communication through workflow-integrated exercises." data-ko="조직의 허리를 강화하는 3~6주 집중 과정. 현업과 연계된 과제를 통해 실질적인 리더십과 소통 능력을 향상시킵니다.">
                        An intensive 3-6 week program to strengthen your organization's core. We improve practical leadership and communication through workflow-integrated exercises.
@@ -391,7 +333,7 @@
 <div class="learn-more-btn translatable" data-cms="services.t6" data-en="Learn more →" data-ko="자세히 보기 →">Learn more →</div>
 </div>
 <div class="service-card" data-modal="modal-custom" role="button" tabindex="0">
-<div class="service-icon">⚙️</div>
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 44 44"><path d="M5 11h16M31 11h8M5 33h8M23 33h16"/><circle cx="26" cy="11" r="5"/><circle cx="18" cy="33" r="5"/></svg></div>
 <h3 class="translatable" data-cms="services.t7" data-en="Custom HR Packages" data-ko="맞춤형 HR 패키지">Custom HR Packages</h3>
 <p class="translatable" data-cms="services.t8" data-en="Comprehensive HR solutions tailored to your company's unique culture and context. We solve complex organizational issues like compensation and job grading." data-ko="기업의 고유한 문화와 상황에 맞춘 종합 HR 솔루션. 보상설계, 평가제도, 직무급 등 복잡한 조직 이슈를 해결합니다.">
                        Comprehensive HR solutions tailored to your company's unique culture and context. We solve complex organizational issues like compensation and job grading.
@@ -485,8 +427,7 @@
             </p>
 <div class="contact-wrapper">
 <div class="contact-info-box">
-<h3 data-cms="contact.logo">PNP Partners</h3>
-<div class="tagline" data-cms="contact.tagline">People &amp; Performance</div>
+<img alt="PNP Partners, People &amp; Performance" class="contact-logo" height="53" src="brand/logos/pnp-logo-white.svg" width="220"/>
 <div class="contact-info-item">
 <span class="translatable" data-cms="contact.t2" data-en="Location" data-ko="주소">Location</span>
 <p class="translatable" data-cms="contact.t3" data-en="Seoul, South Korea" data-ko="대한민국 서울">Seoul, South Korea</p>
