@@ -1,0 +1,23 @@
+# PNP Partners
+
+> HR consulting firm in Seoul, Korea. HR coaching for startups and SMEs, executive coaching, and pay, performance and organizational design.
+
+PNP Partners는 서울의 HR 컨설팅 회사입니다. 스타트업과 중소기업 인사 코칭, 임원 코칭, 직무급·평가·보상 제도 설계를 제공합니다. 대표 컨설턴트 김정일.
+
+## 서비스
+
+- [중소기업 인사 코칭](https://pnpp.kr/services/sme-hr-coaching/): 인사팀이 없거나 기준이 없는 중소기업을 위한 6개월 인사 코칭. 진단, 제도 설계, 실행을 함께 진행합니다. 1개월차 월 4회, 이후 월 2회 방문.
+- [관리자 및 임원 코칭](https://pnpp.kr/services/executive-coaching/): 중간관리자와 임원을 위한 3~6주 집중 코칭. 현업 연계형 과제, 1:1 면담과 피드백, 변화 관리, 전략적 의사결정을 다룹니다. LG전자 임원 코칭 경험.
+- [맞춤형 HR 패키지](https://pnpp.kr/services/hr-system-design/): 직무급과 보상 체계, BSC 성과 관리, 저성과자 관리, 조직 설계 컨설팅. 삼성생명, 인천지하철공사, 롯데면세점, 국립생태원 프로젝트 경험.
+
+## Services
+
+- [SME HR Coaching](https://pnpp.kr/en/services/sme-hr-coaching/): Six-month HR coaching for Korean SMEs and startups: diagnosis, system design and execution, with 4 visits in month one and 2 a month after.
+- [Manager and Executive Coaching](https://pnpp.kr/en/services/executive-coaching/): A 3–6 week coaching program for managers and executives in Korea: on-the-job exercises, feedback skills, change management and strategic decisions.
+- [Custom HR Packages](https://pnpp.kr/en/services/hr-system-design/): Job-based pay, BSC performance management and organizational design in Korea. Experience with Samsung Life, Incheon Transit and Lotte Duty Free.
+
+## Contact
+
+- Email: info@pnpp.kr
+- Phone: +82 10.8703.3555
+- Location: Seoul, South Korea
